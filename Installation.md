@@ -1,5 +1,5 @@
 # System preparation #
-1. Install [dependencies](https://github.com/manpaz/python-escpos/wiki/Dependencies)
+1. Install the required [dependencies](https://github.com/manpaz/python-escpos/wiki/Dependencies)
 
 1. Get the _Product ID_ and _Vendor ID_ from the lsusb command
  ```
