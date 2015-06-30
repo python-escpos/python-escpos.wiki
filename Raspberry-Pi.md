@@ -2,13 +2,13 @@ This instructions were tested on Raspbian.
 
 Unless you have done any distro with libusb-1.0 on the Raspberry Pi, the following instructions should works fine on your raspberry distro.
 
-# Dependencies #
+##Dependencies##
 First, install the packages available on Raspbian.
 ```
 # apt-get install python-imaging python-serial python-setuptools
 ```
 
-## PyUSB ##
+####PyUSB####
 PyUSB 1.0 is not available on Ubuntu, so you have to download and install it manually
 
   1. Download the latest tarball from [Sourceforge](http://sourceforge.net/projects/pyusb/files/)
@@ -22,7 +22,7 @@ PyUSB 1.0 is not available on Ubuntu, so you have to download and install it man
 # sudo python setup.py install
 ```
 
-## python-qrcode ##
+####python-qrcode####
   1. Checkout the code from github
   1. Install the library
 ```
@@ -32,8 +32,8 @@ PyUSB 1.0 is not available on Ubuntu, so you have to download and install it man
 # sudo python setup.py install
 ```
 
-# Installation #
-## escpos 1.0-1 ##
+##Installation##
+###escpos 1.0-1###
 If you have installed pyusb for libusb-1.0 then you need to:
   1. Download the latest file
   1. Decompress the file
