@@ -58,7 +58,7 @@ Epson = printer.File("/dev/usb/lp1")
 ```
 The default is "/dev/usb/lp0", so if the printer is located on that node, then you don't necessary need to pass the node name.
 
-# Define your instance #
+## Define your instance ##
 The following example demonstrate how to initialize the Epson TM-TI88IV on USB interface
 ```
 from escpos import *
@@ -76,7 +76,7 @@ Epson.barcode('1324354657687','EAN13',64,2,'','')
 Epson.cut()
 ```
 
-# How to update your code for USB printers #
+## How to update your code for USB printers ##
 Old code
 ```
 Epson = escpos.Escpos(0x04b8,0x0202,0)
