@@ -23,6 +23,6 @@ Based on socket
   * `host` is an alphanumeric host name, could be either DNS host name or IP address.
   * `port` to write to (default = 9100)
 
-###File("file_name")####
+####File("file_name")####
 Printcap printers
  * `file_name` is the full path to the device file name
