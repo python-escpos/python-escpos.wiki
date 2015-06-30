@@ -1,5 +1,5 @@
-# Define your printer #
-## USB printer ##
+## Define your printer ##
+### USB printer ###
 
 Before start creating your Python ESC/POS printer instance, you must see at your system for the printer parameters. This is done with the 'lsusb' command.
 
@@ -29,27 +29,34 @@ The first command will yields the "Interface" number that must be handy to have 
 Epson = printer.Usb(0x04b8,0x0202)
 ```
 
-**USB Printer initialization - custom**
 By default the "Interface" number is "0" and the "Output Endpoint" address is "0x01", if you have other values then you can define with your instance.
 So, assuming that we have another printer where in\_ep is on 0x81 and out\_ep=0x02,
 then the printer definition should looks like:
+**Generic USB Printer initialization**
 ```
 Generic = printer.Usb(0x1a2b,0x1a2b,0,0x81,0x02)
 ```
 
-## Network printer ##
+### Network printer ###
 You only need the IP of your printer, either because it is getting its IP by DHCP or you set it manually.
 **Network Printer initialization**
 ```
 Epson = printer.Network("192.168.1.99")
 ```
 
-## Serial printer ##
+### Serial printer ###
 Must of the default values set by the DIP switches for the serial printers, have been set as default on the serial printer class, so the only thing you need to know is which serial port the printer is hooked up.
 **Serial printer initialization**
 ```
 Epson = printer.Serial("/dev/tty0")
 ```
+
+### Other printers ###
+Some printers under /dev can't be used or initialized with any of the methods described above. Usually, those are printers used by printcap, however, if you know the device name, you could try the initialize passing the device node name.
+```
+Epson = printer.File("/dev/usb/lp1")
+```
+The default is "/dev/usb/lp0", so if the printer is located on that node, then you don't necessary need to pass the node name.
 
 # Define your instance #
 The following example demonstrate how to initialize the Epson TM-TI88IV on USB interface
