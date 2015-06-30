@@ -1,4 +1,4 @@
-# System preparation #
+##System preparation##
 1. Install the required [dependencies](https://github.com/manpaz/python-escpos/wiki/Dependencies)
 
 1. Get the _Product ID_ and _Vendor ID_ from the lsusb command
@@ -18,7 +18,7 @@
  # sudo service udev restart
  ```
 
-# Install #
+##Install##
 
   1. Checkout the code or download the latest compressed file of choice and decompress it
   1. Change directory to python-escpos and install the package
