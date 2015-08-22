@@ -17,6 +17,10 @@
  ```
  # sudo service udev restart
  ```
+ In some new systems it is done with
+ ```
+ sudo udevadm control --reload
+ ```
 
 ##Install##
 
