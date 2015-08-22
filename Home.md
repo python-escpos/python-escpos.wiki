@@ -4,4 +4,4 @@ The standard usage is send raw text to the printer, but in also helps the user t
 
 Text can be justified and fonts can be changed by size, type and weight.
 
-Also, this module handles some hardware functionalities like, cut paper, cash drawer kicking, printer reset, carriage return and others concerned to the carriage alignment.
+Also, this module handles some hardware functionalists like, cut paper, cash drawer kicking, printer reset, carriage return and others concerned to the carriage alignment.
