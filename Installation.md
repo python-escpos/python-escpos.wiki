@@ -23,12 +23,11 @@
  ```
 
 ##Install##
-
-  1. Checkout the code or download the latest compressed file of choice and decompress it
-  1. Change directory to python-escpos and install the package
- ```
- # cd python-escpos
- # python setup.py build
- # sudo python setup.py install
- ```
-  1. Enjoy !!!
+* Clone python-escpos from github
+* Change directory to python-escpos and install the package
+```
+# cd python-escpos
+# python setup.py build
+# sudo python setup.py install
+```
+* Enjoy !!!
