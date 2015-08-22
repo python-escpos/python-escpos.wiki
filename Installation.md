@@ -19,7 +19,7 @@
  ```
  In some new systems it is done with
  ```
- sudo udevadm control --reload
+ # sudo udevadm control --reload
  ```
 
 ##Install##
