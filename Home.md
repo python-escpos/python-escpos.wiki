@@ -5,3 +5,13 @@ The standard usage is send raw text to the printer, but in also helps the user t
 Text can be justified and fonts can be changed by size, type and weight.
 
 Also, this module handles some hardware functionalists like, cut paper, cash drawer kicking, printer reset, carriage return and others concerned to the carriage alignment.
+
+***
+There are some different prints I'd like to acquire, but unfortunately
+not all, even used, are cheaper and easy to get.
+
+If you want to help funding money to get more printers or just want to
+donate because you like the project, please be in touch and I'll be
+sending my PayPal info so you can donate.
+
+Thank you!
